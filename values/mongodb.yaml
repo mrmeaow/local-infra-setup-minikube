@@ -1,0 +1,23 @@
+architecture: replicaset
+replicaCount: 3
+auth:
+  enabled: false
+
+# Enable replica set for transactions
+replicaSetName: rs0
+
+# Disable arbiter - 3 data nodes sufficient
+arbiter:
+  enabled: false
+
+persistence:
+  size: 2Gi
+  storageClassName: standard
+
+resources:
+  requests:
+    memory: "256Mi"
+    cpu: "100m"
+  limits:
+    memory: "512Mi"
+    cpu: "500m"

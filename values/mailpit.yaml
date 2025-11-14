@@ -1,0 +1,3 @@
+service:
+  smtpPort: 1025
+  uiPort: 8025

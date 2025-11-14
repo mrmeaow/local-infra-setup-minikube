@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: local-dev
+data:
+  MONGO_URL: "mongodb://localhost:27017"
+  POSTGRES_URL: "postgresql://devuser:devpass@localhost:5432/devdb"
+  REDIS_URL: "redis://localhost:6379"
+  STORAGE: "http://localhost:9100"
+  SMTP: "localhost:1025"

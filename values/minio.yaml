@@ -1,0 +1,27 @@
+replicas: 1
+
+mode: standalone
+
+rootUser: root
+rootPassword: secretkey
+
+persistence:
+  enabled: true
+  size: 5Gi
+  storageClassName: standard
+
+resources:
+  requests:
+    memory: "256Mi"
+    cpu: "100m"
+  limits:
+    memory: "512Mi"
+    cpu: "500m"
+
+service:
+  type: ClusterIP
+  port: 9000
+
+consoleService:
+  type: ClusterIP
+  port: 9090

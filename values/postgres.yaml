@@ -1,0 +1,20 @@
+auth:
+  username: devuser
+  password: devpass
+  postgresPassword: rootpass
+  database: devdb
+
+primary:
+  persistence:
+    size: 5Gi
+    storageClassName: standard
+  resources:
+    requests:
+      memory: "256Mi"
+      cpu: "100m"
+    limits:
+      memory: "512Mi"
+      cpu: "500m"
+
+readReplicas:
+  enabled: false
