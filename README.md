@@ -30,6 +30,12 @@ All documentation is in the `docs/` directory. Start here:
 - [**NODEJS_MONGODB_CONNECTION.md**](./docs/NODEJS_MONGODB_CONNECTION.md) - Complete guide
 - [**MONGODB_TRANSACTIONS.md**](./docs/MONGODB_TRANSACTIONS.md) - Transaction examples
 
+### For SigNoz & Observability
+- [**SIGNOZ_OTEL_INTEGRATION.md**](./docs/SIGNOZ_OTEL_INTEGRATION.md) - Send logs & traces to SigNoz
+  - Node.js, Python, Java, Go examples
+  - HTTP/gRPC endpoints
+  - Dashboard access at `http://localhost:3301`
+
 ### For MongoDB Compass
 - [**MONGODB_COMPASS_CONNECTION.md**](./docs/MONGODB_COMPASS_CONNECTION.md) - Connection setup
 - Connection string: `mongodb://localhost:27017/?replicaSet=rs0&directConnection=true`
@@ -53,7 +59,9 @@ All documentation is in the `docs/` directory. Start here:
 | MinIO API | `http://localhost:9100` |
 | MinIO Console | `http://localhost:9090` (user: root, pass: secretkey) |
 | Mailpit | `http://localhost:8025` (SMTP: localhost:1025) |
-| SigNoz | `http://localhost:3301` |
+| SigNoz UI | `http://localhost:3301` |
+| SigNoz OTEL (gRPC) | `localhost:4317` |
+| SigNoz OTEL (HTTP) | `http://localhost:4318` |
 
 ## 📊 Project Structure
 

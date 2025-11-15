@@ -45,5 +45,11 @@ kubectl port-forward svc/mailpit-smtp 1025:25 -n $NS >/dev/null 2>&1 &
 log_forward "SigNoz UI:     localhost:3301 ← svc/signoz:8080"
 kubectl port-forward svc/signoz 3301:8080 -n $NS >/dev/null 2>&1 &
 
+log_forward "SigNoz OTEL (gRPC):  localhost:4317 ← svc/signoz-otel-collector:4317"
+kubectl port-forward svc/signoz-otel-collector 4317:4317 -n $NS >/dev/null 2>&1 &
+
+log_forward "SigNoz OTEL (HTTP):  localhost:4318 ← svc/signoz-otel-collector:4318"
+kubectl port-forward svc/signoz-otel-collector 4318:4318 -n $NS >/dev/null 2>&1 &
+
 echo ""
 log_info "Port-forwards established! Services available on localhost."

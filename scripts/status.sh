@@ -84,4 +84,17 @@ else
   echo -e "${RED}✗ SigNoz${NC}       (port-forward not ready)"
 fi
 
+# SigNoz OTEL
+if nc -z localhost 4317 2>/dev/null; then
+  echo -e "${GREEN}✓ SigNoz OTEL (gRPC)${NC}  localhost:4317"
+else
+  echo -e "${RED}✗ SigNoz OTEL (gRPC)${NC}  (port-forward not ready)"
+fi
+
+if nc -z localhost 4318 2>/dev/null; then
+  echo -e "${GREEN}✓ SigNoz OTEL (HTTP)${NC}  localhost:4318"
+else
+  echo -e "${RED}✗ SigNoz OTEL (HTTP)${NC}  (port-forward not ready)"
+fi
+
 echo ""
